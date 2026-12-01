@@ -65,25 +65,25 @@ const TARGETS_DATA: readonly TargetRecord[] = Object.freeze([
   {
     canonicalName: 'Claude Code',
     providerName: 'claude-code',
-    score: 0.10317460317460318,
+    score: 0.1865079365079365,
     positions: {
-      cli: 0,
+      cli: 0.25,
       ext: 0.16666666666666666,
       stars: 0.14285714285714285,
     },
     signals: {
       cli: {
-        value: 80220622,
+        value: 68437667,
         source: 'npm',
-        period: '2026-09',
+        period: '2026-12',
       },
       ext: {
-        value: 24436488,
+        value: 31355598,
         source: 'marketplace',
         period: 'cumulative',
       },
       stars: {
-        value: 143601,
+        value: 157665,
         source: 'github',
         period: 'cumulative',
       },
@@ -92,25 +92,25 @@ const TARGETS_DATA: readonly TargetRecord[] = Object.freeze([
   {
     canonicalName: 'OpenAI Codex',
     providerName: 'codex',
-    score: 0.31746031746031744,
+    score: 0.20634920634920637,
     positions: {
-      cli: 0.3333333333333333,
+      cli: 0,
       ext: 0.3333333333333333,
       stars: 0.2857142857142857,
     },
     signals: {
       cli: {
-        value: 71337740,
+        value: 112370637,
         source: 'npm',
-        period: '2026-09',
+        period: '2026-12',
       },
       ext: {
-        value: 13694142,
+        value: 17320259,
         source: 'marketplace',
         period: 'cumulative',
       },
       stars: {
-        value: 120532,
+        value: 136936,
         source: 'github',
         period: 'cumulative',
       },
@@ -126,12 +126,12 @@ const TARGETS_DATA: readonly TargetRecord[] = Object.freeze([
     },
     signals: {
       ext: {
-        value: 5164672,
+        value: 6091129,
         source: 'marketplace',
         period: 'cumulative',
       },
       stars: {
-        value: 67254,
+        value: 72017,
         source: 'github',
         period: 'cumulative',
       },
@@ -147,12 +147,12 @@ const TARGETS_DATA: readonly TargetRecord[] = Object.freeze([
     },
     signals: {
       ext: {
-        value: 77942648,
+        value: 79510554,
         source: 'marketplace',
         period: 'cumulative',
       },
       stars: {
-        value: 9974,
+        value: 9938,
         source: 'github',
         period: 'cumulative',
       },
@@ -161,25 +161,25 @@ const TARGETS_DATA: readonly TargetRecord[] = Object.freeze([
   {
     canonicalName: 'OpenCode',
     providerName: 'open-code',
-    score: 0.5555555555555555,
+    score: 0.5,
     positions: {
-      cli: 0.6666666666666666,
+      cli: 0.5,
       ext: 1,
       stars: 0,
     },
     signals: {
       cli: {
-        value: 10280722,
+        value: 15403385,
         source: 'npm',
-        period: '2026-09',
+        period: '2026-12',
       },
       ext: {
-        value: 1058575,
+        value: 1376602,
         source: 'marketplace',
         period: 'cumulative',
       },
       stars: {
-        value: 202905,
+        value: 230299,
         source: 'github',
         period: 'cumulative',
       },
@@ -188,13 +188,19 @@ const TARGETS_DATA: readonly TargetRecord[] = Object.freeze([
   {
     canonicalName: 'Aider',
     providerName: 'aider',
-    score: 0.5714285714285714,
+    score: 0.6607142857142857,
     positions: {
+      cli: 0.75,
       stars: 0.5714285714285714,
     },
     signals: {
+      cli: {
+        value: 343209,
+        source: 'pypi',
+        period: '2026-12',
+      },
       stars: {
-        value: 48636,
+        value: 50329,
         source: 'github',
         period: 'cumulative',
       },
@@ -211,17 +217,17 @@ const TARGETS_DATA: readonly TargetRecord[] = Object.freeze([
     },
     signals: {
       cli: {
-        value: 15120,
+        value: 25454,
         source: 'npm',
-        period: '2026-09',
+        period: '2026-12',
       },
       ext: {
-        value: 4041482,
+        value: 4640256,
         source: 'marketplace',
         period: 'cumulative',
       },
       stars: {
-        value: 35717,
+        value: 36594,
         source: 'github',
         period: 'cumulative',
       },
@@ -237,12 +243,12 @@ const TARGETS_DATA: readonly TargetRecord[] = Object.freeze([
     },
     signals: {
       ext: {
-        value: 1969719,
+        value: 2120774,
         source: 'marketplace',
         period: 'cumulative',
       },
       stars: {
-        value: 24318,
+        value: 24233,
         source: 'github',
         period: 'cumulative',
       },
@@ -254,8 +260,8 @@ const TARGETS_DATA: readonly TargetRecord[] = Object.freeze([
 export const POPULARITY_DATA: PopularityData = Object.freeze({
   resolvedOrder: RESOLVED_ORDER,
   targets: TARGETS_DATA,
-  refreshedAt: '2026-09-01T06:01:07.143Z',
-  refreshPeriod: '2026-09',
+  refreshedAt: '2026-12-01T06:01:06.053Z',
+  refreshPeriod: '2026-12',
   poolSizeAcknowledgment: POOL_SIZE_ACKNOWLEDGMENT,
   disclaimer: DISCLAIMER,
   methodPointer: METHOD_POINTER,
